@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Salary Planner</string>
+
+    <string name="placeholder_name">Expense Name</string>
+    <string name="placeholder_amount">₱0</string>
+    <string name="placeholder_date">Due Date</string>
+    <string name="tag_needs">Needs</string>
+    <string name="btn_mark_as_paid">Mark as Paid</string>
+    <string name="desc_edit">Edit Expense</string>
+    <string name="desc_delete">Delete Expense</string>
+
+</resources>

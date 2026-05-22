@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0" />
+
+    <!-- Peso ₱ symbol - vertical bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,28 L47,80 Q47,82 49,82 L59,82 Q61,82 61,80 L61,28 Q61,26 59,26 L49,26 Q47,26 47,28Z" />
+
+    <!-- Peso ₱ symbol - top curve -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49,26 Q70,26 70,40 Q70,54 49,54Z"
+        android:strokeWidth="0" />
+
+    <!-- Horizontal lines of ₱ -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M43,44 L73,44 Q75,44 75,47 L75,49 Q75,52 73,52 L43,52 Q41,52 41,49 L41,47 Q41,44 43,44Z" />
+
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M43,35 L73,35 Q75,35 75,38 L75,40 Q75,43 73,43 L43,43 Q41,43 41,40 L41,38 Q41,35 43,35Z" />
+
+    <!-- Small bar chart at bottom right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M64,68 L68,68 L68,80 L64,80Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5"
+        android:pathData="M70,62 L74,62 L74,80 L70,80Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.8"
+        android:pathData="M76,56 L80,56 L80,80 L76,80Z" />
+
+</vector>

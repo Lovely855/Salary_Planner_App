@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    item_expense.xml
+    ─────────────────────────────────────────────────────────────────
+    Matches the reference design:
+      Row 1 : [Bill Name]  [Category Pill]  [Edit icon]  [Delete icon]
+      Row 2 : ₱Amount  (green)
+      Row 3 : Due: Apr 20  (X days)
+      Row 4 : [Mark as Paid] green button  — OR — [✓ Paid] muted text
+    ─────────────────────────────────────────────────────────────────
+-->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="#1E1E1E"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- ── Row 1: Name  |  Category  |  Edit  |  Delete ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- Bill Name -->
+            <TextView
+                android:id="@+id/tvBillName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Electricity"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- Category Pill -->
+            <TextView
+                android:id="@+id/tvCategory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_category_pill"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="3dp"
+                android:text="Needs"
+                android:textColor="#22C55E"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <!-- Edit Icon -->
+            <ImageButton
+                android:id="@+id/btnEdit"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="4dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Edit Bill"
+                android:padding="4dp"
+                android:src="@android:drawable/ic_menu_edit"
+                app:tint="#9BA3AF" />
+
+            <!-- Delete Icon -->
+            <ImageButton
+                android:id="@+id/btnDelete"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Delete Bill"
+                android:padding="4dp"
+                android:src="@android:drawable/ic_menu_delete"
+                app:tint="#9BA3AF" />
+        </LinearLayout>
+
+        <!-- ── Row 2: Amount ── -->
+        <TextView
+            android:id="@+id/tvAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="₱1,500"
+            android:textColor="#22C55E"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- ── Row 3: Due Date + Days Remaining ── -->
+        <TextView
+            android:id="@+id/tvDueDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Due: Apr 20  (9 days)"
+            android:textColor="#9BA3AF"
+            android:textSize="12sp" />
+
+        <!-- ── Row 4: Mark as Paid OR ✓ Paid ── -->
+
+        <!-- "Mark as Paid" green button — shown when NOT paid -->
+        <Button
+            android:id="@+id/btnMarkPaid"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="#22C55E"
+            android:text="Mark as Paid"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="visible"
+            app:cornerRadius="10dp" />
+
+        <!-- "✓ Paid" muted row — shown when already paid -->
+        <TextView
+            android:id="@+id/tvPaidLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:text="✓  Paid"
+            android:textColor="#9BA3AF"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
